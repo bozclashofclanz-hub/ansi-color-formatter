@@ -1,0 +1,1 @@
+from ansi_color_formatter.cli import main\nif __name__ == "__main__":\n    main()\n

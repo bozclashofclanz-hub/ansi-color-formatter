@@ -1,0 +1,1 @@
+"""ansi-color-formatter - Terminal ANSI string colorizer and strip-formatting utility"""\n__version__ = "0.1.0"\n
